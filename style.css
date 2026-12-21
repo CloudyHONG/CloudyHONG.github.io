@@ -1,0 +1,45 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;color:#222;background:#fafaf8;line-height:1.8}
+img{display:block;width:100%}
+
+.hero{min-height:100vh;min-height:100svh;background-size:cover;background-position:60% center;position:relative;display:flex;align-items:flex-end;color:#fff}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,.1) 60%)}
+.hero-inner{position:relative;padding:0 8vw 12vh;max-width:900px}
+.hero h1{font-size:clamp(2.2rem,6vw,4.5rem);font-weight:700;letter-spacing:.04em;line-height:1.2}
+.hero h1 span{font-weight:300;display:inline-block}
+.sub{margin-top:1rem;font-size:clamp(1rem,2vw,1.35rem)}
+.tags{opacity:.8;font-size:.95rem;letter-spacing:.1em;margin-top:.3rem}
+.btn{display:inline-block;margin-top:2rem;padding:.8rem 2.2rem;border:1px solid #fff;color:#fff;text-decoration:none;letter-spacing:.15em;transition:.25s}
+.btn:hover{background:#fff;color:#111}
+
+section{padding:96px 6vw}
+h2{font-size:1.6rem;letter-spacing:.2em;font-weight:500;margin-bottom:2.5rem;text-align:center}
+
+.grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid figure{aspect-ratio:4/5;overflow:hidden;background:#ddd}
+.grid img{height:100%;object-fit:cover;transition:transform .6s}
+.grid figure:hover img{transform:scale(1.05)}
+
+.about{background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;max-width:none}
+.about-img,.about-text{max-width:560px;width:100%}
+.about-img{justify-self:end}
+.about-img img{aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}
+.about-text h2{text-align:left}
+.about-text p{margin-bottom:1.1rem;font-size:1.05rem}
+
+footer{background:#111;color:#bbb;text-align:center;padding:56px 6vw 40px}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 32px;margin-bottom:28px}
+.links a{color:#fff;text-decoration:none;letter-spacing:.1em;border-bottom:1px solid transparent}
+.links a:hover{border-color:#fff}
+footer p{font-size:.85rem}
+
+@media(max-width:820px){
+  section{padding:64px 5vw}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .about{grid-template-columns:1fr;gap:32px}
+  .about-img{justify-self:center}
+  .hero{background-position:45% center}
+  .hero-inner{padding-bottom:10vh}
+}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.grid figure{aspect-ratio:4/3}}
